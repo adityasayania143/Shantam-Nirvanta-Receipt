@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build outputs
+client/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite databases & journals
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local data, generated receipts, backups, builder documents & temporary uploads
+data/
+storage/
+uploads/
+tmp/
+launch-shantam-nirvanta.bat
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
